@@ -1,0 +1,2 @@
+is_cold_start,user_id,MARS_precision@10,MARS_recall@10,MARS_novelty@10,MARS_diversity@10,BPR_Baseline_precision@10,BPR_Baseline_recall@10,BPR_Baseline_novelty@10,BPR_Baseline_diversity@10,AgentCF_precision@10,AgentCF_recall@10,AgentCF_novelty@10,AgentCF_diversity@10
+Warm-Start Users,69804.435,0.1238,0.010334205123969686,1.240975543707648,0.56006444,0.1238,0.010334205123969686,1.240975543707648,0.56006444,0.1005,0.008092489242187029,2.9800769050373077,0.6185032
